@@ -1,0 +1,10 @@
+$ pytest -q   (without TEST_DATABASE_URL: integration tests skipped)
+sssssssssssssss.................                                         [100%]
+=============================== warnings summary ===============================
+../../../../opt/mm/envs/ml/lib/python3.12/site-packages/fastapi/testclient.py:1
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [15] tests/test_integration.py: needs TEST_DATABASE_URL (PostgreSQL) and Redis; see tests/conftest.py
+17 passed, 15 skipped, 1 warning in 1.08s

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">FieldVision AI</title>
+  <rect width="64" height="64" rx="14" fill="#1d4ed8"/>
+  <path d="M18 13h-5v10M46 13h5v10M13 41v10h10M51 41v10H41" fill="none" stroke="#bfdbfe" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M24 19h21M24 19v27M24 32h16" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="43" cy="43" r="6" fill="none" stroke="#67e8f9" stroke-width="4"/>
+  <circle cx="43" cy="43" r="2" fill="#67e8f9"/>
+</svg>

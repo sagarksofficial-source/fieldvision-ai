@@ -1,0 +1,11 @@
+# Caddy reverse proxy with automatic HTTPS (VPS option). Replace the domain with YOUR domain.
+# Caddy gets and renews the certificate by itself. Ports 80 and 443 must be open to the internet.
+your-domain.example {
+	encode gzip
+	request_body {
+		max_size 250MB
+	}
+	header Strict-Transport-Security "max-age=31536000"
+	# Normal requests and WebSockets both go to the FastAPI server (it also serves the web page).
+	reverse_proxy 127.0.0.1:8000
+}

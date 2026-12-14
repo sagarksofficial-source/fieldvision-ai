@@ -1,0 +1,61 @@
+Nothing to apply. Database is up to date.
+2026-11-21 07:58:25,572 [supervisor] INFO started worker process 0 (pid 639)
+2026-11-21 07:58:25,606 [supervisor] INFO retention cleanup: {'detections_deleted': 0, 'tracks_deleted': 0, 'sessions_deleted': 0}
+API_ACCESS_TOKEN is empty: anyone who can reach this server can use it. OK for local use only.
+INFO:     Started server process [636]
+INFO:     Uvicorn running on http://127.0.0.1:8768 (Press CTRL+C to quit)
+2026-11-21 07:58:28,459 [worker-0] INFO worker w0-639 ready: model=yolov8n.pt device=cpu torch_threads=1
+Worker: {"worker_id": "w0-639", "pid": 639, "started_at": 1795247908.5033107, "last_seen": 1795247908.5038874, "sessions": [], "capacity": 2, "model": "yolov8n.pt", "device": "cpu"}
+2026-11-21 07:58:29,454 [worker-0] INFO started session b096af8c-0fcc-4916-845a-f9bc3475f980
+2026-11-21 07:58:29,559 [worker-0] INFO started session 85d7dd73-188b-45d0-b5a1-8bb21518471f
+{
+  "feeds": 2,
+  "session_statuses": [
+    "completed",
+    "completed"
+  ],
+  "frames_processed_by_worker_per_feed": [
+    26,
+    27
+  ],
+  "rows_per_feed": [
+    108,
+    116
+  ],
+  "track_ids_per_feed": [
+    [
+      1,
+      2,
+      3,
+      5,
+      7
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      6
+    ]
+  ],
+  "live_results_received": 53,
+  "detections_rows_in_database_export": 224,
+  "tracks_in_database": 10,
+  "unique_classes": [
+    "bus",
+    "person"
+  ],
+  "measured_infer_ms_mean": 71.6,
+  "measured_worker_fps_last": 8.06,
+  "measured_server_latency_ms_median": 72.7,
+  "hardware": {
+    "platform": "Linux x86_64 (sandbox)",
+    "processor": "x86_64",
+    "cpu_count": 1,
+    "worker": "cpu",
+    "model": "yolov8n.pt"
+  }
+}
+SMOKE TEST PASSED
+2026-11-21 07:58:33,787 [worker-0] INFO worker w0-639 stopped
+2026-11-21 07:58:34,118 [supervisor] INFO stopping workers...

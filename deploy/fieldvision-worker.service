@@ -1,0 +1,14 @@
+# systemd unit for the worker supervisor on a Linux VPS.
+[Unit]
+Description=FieldVision AI workers
+After=network.target postgresql.service redis-server.service
+
+[Service]
+User=fieldvision
+WorkingDirectory=/opt/fieldvision-ai/backend
+ExecStart=/opt/fieldvision-ai/.venv/bin/python -m app.workers.main
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+# Cloudflare named tunnel (needs a domain managed in Cloudflare). See README, "Custom domain".
+# Replace <TUNNEL-ID> and the hostname. The credentials file is created by "cloudflared tunnel create".
+tunnel: <TUNNEL-ID>
+credentials-file: C:\Users\YOUR-NAME\.cloudflared\<TUNNEL-ID>.json
+ingress:
+  - hostname: fieldvision.your-domain.example
+    service: http://localhost:8000
+  - service: http_status:404

@@ -1,0 +1,47 @@
+# Python
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Runtime data (never commit videos or model weights)
+storage/uploads/*
+storage/recordings/*
+!storage/uploads/.gitkeep
+!storage/recordings/.gitkeep
+models/*.pt
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+data/
+datasets/
+*.log
+# Node
+node_modules/
+frontend/dist/
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
+storage/*.mp4
+storage/sample-input.jpg
+
+# Local exports, temporary files and project report materials
+/tmp/
+/output/
+/presentation/
+/report_diagrams/
+/report_screenshots/
+/FieldVision_fill_in_checklist_completed.xlsx

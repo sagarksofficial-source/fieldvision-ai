@@ -1,0 +1,23 @@
+$ curl checks against the API serving the built page (port 8766)
+/              200 text/html; charset=utf-8
+/favicon.svg   200 image/svg+xml
+/robots.txt    200 text/plain; charset=utf-8
+/sitemap.xml   404 text/plain; charset=utf-8
+/api/health    200 application/json
+/api/nope      404 application/json
+/some/page     200 text/html; charset=utf-8
+
+$ curl -sI /   (selected headers)
+x-content-type-options: nosniff
+referrer-policy: no-referrer
+x-frame-options: DENY
+permissions-policy: camera=(self), microphone=(), geolocation=()
+
+$ curl /robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /ws/
+
+$ curl /api/health
+{"status":"ok","database":true,"redis":true,"auth_required":false,"version":"1.0.0"}

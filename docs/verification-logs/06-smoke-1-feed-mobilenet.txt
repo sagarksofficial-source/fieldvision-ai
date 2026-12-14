@@ -1,0 +1,53 @@
+Nothing to apply. Database is up to date.
+2026-11-21 07:59:53,688 [supervisor] INFO started worker process 0 (pid 689)
+2026-11-21 07:59:53,723 [supervisor] INFO retention cleanup: {'detections_deleted': 0, 'tracks_deleted': 0, 'sessions_deleted': 0}
+API_ACCESS_TOKEN is empty: anyone who can reach this server can use it. OK for local use only.
+INFO:     Started server process [686]
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+2026-11-21 07:59:56,536 [worker-0] INFO worker w0-689 ready: model=yolov8n.pt device=cpu torch_threads=1
+Worker: {"worker_id": "w0-689", "pid": 689, "started_at": 1795247996.5778873, "last_seen": 1795247996.5783403, "sessions": [], "capacity": 2, "model": "yolov8n.pt", "device": "cpu"}
+/opt/mm/envs/ml/lib/python3.12/site-packages/deep_sort_realtime/embedder/embedder_pytorch.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-11-21 07:59:58,206 [worker-0] INFO MobileNetV2 Embedder for Deep Sort initialised
+2026-11-21 07:59:58,287 [worker-0] INFO started session da58dcbf-cfba-4f3b-beeb-2cce48a83203
+{
+  "feeds": 1,
+  "session_statuses": [
+    "completed"
+  ],
+  "frames_processed_by_worker_per_feed": [
+    21
+  ],
+  "rows_per_feed": [
+    88
+  ],
+  "track_ids_per_feed": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "live_results_received": 21,
+  "detections_rows_in_database_export": 88,
+  "tracks_in_database": 5,
+  "unique_classes": [
+    "bus",
+    "person"
+  ],
+  "measured_infer_ms_mean": 71.1,
+  "measured_worker_fps_last": 5.38,
+  "measured_server_latency_ms_median": 179.3,
+  "hardware": {
+    "platform": "Linux x86_64 (sandbox)",
+    "processor": "x86_64",
+    "cpu_count": 1,
+    "worker": "cpu",
+    "model": "yolov8n.pt"
+  }
+}
+SMOKE TEST PASSED
+2026-11-21 08:00:02,435 [worker-0] INFO worker w0-689 stopped
+2026-11-21 08:00:02,737 [supervisor] INFO stopping workers...

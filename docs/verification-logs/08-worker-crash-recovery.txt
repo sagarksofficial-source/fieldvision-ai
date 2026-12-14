@@ -1,0 +1,26 @@
+Wrote /home/claude/fieldvision-ai/storage/sample_long.mp4 (450 frames, 15 fps, 640x480)
+Nothing to apply. Database is up to date.
+2026-11-21 08:00:06,490 [supervisor] INFO started worker process 0 (pid 717)
+2026-11-21 08:00:06,523 [supervisor] INFO retention cleanup: {'detections_deleted': 0, 'tracks_deleted': 0, 'sessions_deleted': 0}
+API_ACCESS_TOKEN is empty: anyone who can reach this server can use it. OK for local use only.
+INFO:     Started server process [714]
+INFO:     Uvicorn running on http://127.0.0.1:8767 (Press CTRL+C to quit)
+2026-11-21 08:00:09,166 [worker-0] INFO worker w0-717 ready: model=yolov8n.pt device=cpu torch_threads=1
+2026-11-21 08:00:09,996 [worker-0] INFO started session 18b1a04b-8060-4cb6-8ecb-d40e1ac906ff
+Killing worker pid 717 in the middle of the session...
+2026-11-21 08:00:12,037 [supervisor] ERROR worker 0 died (exit code -9); restarting
+2026-11-21 08:00:12,038 [supervisor] INFO started worker process 0 (pid 727)
+2026-11-21 08:00:14,531 [worker-0] INFO worker w0-727 ready: model=yolov8n.pt device=cpu torch_threads=1
+2026-11-21 08:00:21,547 [supervisor] WARNING recovery: restarted 18b1a04b-8060-4cb6-8ecb-d40e1ac906ff
+2026-11-21 08:00:21,993 [worker-0] INFO started session 18b1a04b-8060-4cb6-8ecb-d40e1ac906ff
+{
+  "killed_worker_pid": 717,
+  "new_worker_pid": 727,
+  "restarts_recorded": 1,
+  "final_status": "completed",
+  "final_worker": "w0-727"
+}
+CRASH RECOVERY TEST PASSED
+2026-11-21 08:00:52,247 [worker-0] INFO worker w0-727 stopped
+2026-11-21 08:00:52,577 [supervisor] INFO stopping workers...
+ALLDONE

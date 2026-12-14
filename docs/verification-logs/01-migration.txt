@@ -1,0 +1,37 @@
+$ python -m app.db.migrate   (fresh empty database)
+Applied: 001_init.sql, 002_retention.sql
+$ python -m app.db.migrate   (second run)
+Nothing to apply. Database is up to date.
+$ python -m app.db.migrate --status
+001_init.sql  applied 2026-11-21 08:02:58
+002_retention.sql  applied 2026-11-21 08:02:58
+$ psql: \dt and \di
+                  List of tables
+ Schema |       Name        | Type  |    Owner    
+--------+-------------------+-------+-------------
+ public | detections        | table | fieldvision
+ public | schema_migrations | table | fieldvision
+ public | sessions          | table | fieldvision
+ public | sources           | table | fieldvision
+ public | tracks            | table | fieldvision
+(5 rows)
+
+                                  List of indexes
+ Schema |              Name              | Type  |    Owner    |       Table       
+--------+--------------------------------+-------+-------------+-------------------
+ public | detections_pkey                | index | fieldvision | detections
+ public | detections_session_track_idx   | index | fieldvision | detections
+ public | detections_session_ts_idx      | index | fieldvision | detections
+ public | detections_source_ts_idx       | index | fieldvision | detections
+ public | detections_ts_brin             | index | fieldvision | detections
+ public | schema_migrations_pkey         | index | fieldvision | schema_migrations
+ public | sessions_active_idx            | index | fieldvision | sessions
+ public | sessions_one_active_per_source | index | fieldvision | sessions
+ public | sessions_pkey                  | index | fieldvision | sessions
+ public | sessions_source_idx            | index | fieldvision | sessions
+ public | sources_created_idx            | index | fieldvision | sources
+ public | sources_pkey                   | index | fieldvision | sources
+ public | tracks_pkey                    | index | fieldvision | tracks
+ public | tracks_source_seen_idx         | index | fieldvision | tracks
+(14 rows)
+

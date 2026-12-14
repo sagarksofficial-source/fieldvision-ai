@@ -1,0 +1,27 @@
+$ npm test
+
+ RUN  v2.1.9 /home/claude/fieldvision-ai/frontend
+
+ ✓ src/App.test.jsx (3 tests) 211ms
+ ✓ src/lib/trails.test.js (6 tests) 4ms
+
+ Test Files  2 passed (2)
+      Tests  9 passed (9)
+   Start at  08:03:05
+   Duration  2.15s (transform 213ms, setup 173ms, collect 328ms, tests 215ms, environment 745ms, prepare 138ms)
+
+
+$ npm run build
+
+> fieldvision-frontend@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.44 kB │ gzip:  0.66 kB
+dist/assets/index-BDqgskfv.css   18.70 kB │ gzip:  3.87 kB
+dist/assets/index-CJHdyPFg.js   171.57 kB │ gzip: 55.69 kB
+✓ built in 1.84s
